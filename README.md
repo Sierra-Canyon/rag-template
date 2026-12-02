@@ -66,6 +66,7 @@ package you just watched install.
 | `rag/preprocess.py` | **P02.** The top half is shipped; you type `tokenize` and `preprocess`. The docstring states your order of operations. |
 | `rag/tfidf.py` | **P04.** The index. The line marked `# CHAPTER FORMULA` takes the formula the chapter gives you. |
 | `rag/keyword.py` | **P06.** tf-idf and BM25 over the passages, with the chapter's `K1` and `B`. |
+| `rag/show.py` | **P06 on.** Prints the whole text of the passages or chunks you name: `uv run python -m rag.show p0028 c00012`. |
 | `rag/scoreboard.py` | **P06.** Every method scored on your five queries in `rag/queries.json`; grows a column in P08 and moves to chunks in P11. |
 | `rag/semantic.py` | **P08.** The chapter's model over the passages, embedded once and saved under `data/` with a guard. |
 | `rag/chunking.py` | **P09.** Word chunks with character positions. Set `SIZE` and `OVERLAP` in the P09 extension. |
